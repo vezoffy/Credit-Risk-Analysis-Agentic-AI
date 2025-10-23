@@ -13,7 +13,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Import the LangGraph application and state definition after loading env
-from agent_workflow import credit_analysis_app, CreditAnalysisState
+from src.state import CreditAnalysisState
+from src.graph import credit_analysis_app
 
 app = FastAPI(
     title="CreditWise AI Backend",
